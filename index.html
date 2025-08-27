@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Western.in - Dress Shop</title>
+  <meta name="description" content="Western.in – Your fashion destination for modern western dresses." />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Roboto:wght@400;500&display=swap" rel="stylesheet">
+  <style>
+    body { font-family: 'Roboto', sans-serif; }
+    h1, h2, h3 { font-family: 'Playfair Display', serif; }
+    html { scroll-behavior: smooth; }
+  </style>
+</head>
+<body class="bg-white text-gray-900">
+
+  <!-- Navbar -->
+  <header class="bg-white shadow sticky top-0 z-50">
+    <div class="max-w-7xl mx-auto flex justify-between items-center px-6 py-4">
+      <a href="/" class="text-2xl font-bold text-pink-600">Western.in</a>
+      <nav class="space-x-6 font-medium">
+        <a href="#home" class="hover:text-pink-600">Home</a>
+        <a href="#shop" class="hover:text-pink-600">Shop</a>
+        <a href="#about" class="hover:text-pink-600">About</a>
+        <a href="#contact" class="hover:text-pink-600">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="relative bg-gradient-to-r from-pink-100 to-pink-50">
+    <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center py-20 px-6">
+      <div class="flex-1 text-center md:text-left">
+        <h1 class="text-5xl md:text-6xl font-bold mb-4 text-gray-800">Discover Your Style</h1>
+        <p class="text-lg mb-6 text-gray-600">Trendy western dresses crafted with elegance and comfort.</p>
+        <a href="#shop" class="px-8 py-3 bg-pink-600 text-white font-semibold rounded-full shadow hover:bg-pink-700 transition">Shop Now</a>
+      </div>
+      <div class="flex-1 mt-10 md:mt-0">
+        <img src="https://images.unsplash.com/photo-1521336575822-6da63fb45455?auto=format&fit=crop&w=800&q=80" 
+             alt="Western Dress" 
+             class="rounded-2xl shadow-lg">
+      </div>
+    </div>
+  </section>
+
+  <!-- Shop Section -->
+  <section id="shop" class="max-w-7xl mx-auto py-20 px-6">
+    <h2 class="text-3xl font-bold text-center mb-12 text-pink-600">Featured Collection</h2>
+    <div class="grid gap-8 md:grid-cols-3">
+      <!-- Product Card -->
+      <div class="p-6 bg-white rounded-2xl shadow hover:shadow-2xl transform hover:-translate-y-2 transition text-center">
+        <img src="https://images.unsplash.com/photo-1520975922071-1c8a1c60e6d1?auto=format&fit=crop&w=400&q=80" alt="Dress 1" class="rounded-xl mb-4 w-full h-64 object-cover">
+        <h3 class="text-xl font-semibold">Floral Summer Dress</h3>
+        <p class="text-pink-600 font-bold mt-2">₹1,499</p>
+        <button class="mt-4 px-6 py-2 bg-pink-600 text-white rounded-full hover:bg-pink-700 transition">Add to Cart</button>
+      </div>
+      <div class="p-6 bg-white rounded-2xl shadow hover:shadow-2xl transform hover:-translate-y-2 transition text-center">
+        <img src="https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f?auto=format&fit=crop&w=400&q=80" alt="Dress 2" class="rounded-xl mb-4 w-full h-64 object-cover">
+        <h3 class="text-xl font-semibold">Elegant Evening Dress</h3>
+        <p class="text-pink-600 font-bold mt-2">₹2,299</p>
+        <button class="mt-4 px-6 py-2 bg-pink-600 text-white rounded-full hover:bg-pink-700 transition">Add to Cart</button>
+      </div>
+      <div class="p-6 bg-white rounded-2xl shadow hover:shadow-2xl transform hover:-translate-y-2 transition text-center">
+        <img src="https://images.unsplash.com/photo-1519744346364-0f72a150b8e8?auto=format&fit=crop&w=400&q=80" alt="Dress 3" class="rounded-xl mb-4 w-full h-64 object-cover">
+        <h3 class="text-xl font-semibold">Casual Denim Dress</h3>
+        <p class="text-pink-600 font-bold mt-2">₹1,899</p>
+        <button class="mt-4 px-6 py-2 bg-pink-600 text-white rounded-full hover:bg-pink-700 transition">Add to Cart</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="bg-pink-50 py-20 px-6">
+    <div class="max-w-5xl mx-auto text-center">
+      <h2 class="text-3xl font-bold mb-6 text-pink-600">About Western.in</h2>
+      <p class="text-lg text-gray-700 leading-relaxed">
+        At Western.in, we believe fashion should be comfortable, sustainable, and stylish. 
+        Our dresses are made with premium fabrics to give you elegance with ease. 
+        From casual wear to party outfits, explore our curated collections tailored for modern women.
+      </p>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="max-w-4xl mx-auto py-20 px-6 text-center">
+    <h2 class="text-3xl font-bold mb-6 text-pink-600">Get in Touch</h2>
+    <p class="mb-6 text-gray-700">Have questions? Reach out to us anytime.</p>
+    <a href="mailto:contact@western.in" class="px-8 py-3 bg-pink-600 text-white font-semibold rounded-full shadow hover:bg-pink-700 transition">Email Us</a>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-gray-900 text-gray-300 py-6 text-center">
+    <p>&copy; <span id="year"></span> Western.in. All rights reserved.</p>
+    <div class="mt-3 space-x-4">
+      <a href="#" class="hover:text-white">Instagram</a>
+      <a href="#" class="hover:text-white">Facebook</a>
+      <a href="#" class="hover:text-white">Twitter</a>
+    </div>
+  </footer>
+
+  <!-- Auto Year Script -->
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
